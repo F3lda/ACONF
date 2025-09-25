@@ -1,0 +1,4 @@
+#<Files ~ "^.*\.png|.*\.jpg|.*\.gif|.*\.txt">
+	Deny from all
+	Require all denied
+#</Files>
